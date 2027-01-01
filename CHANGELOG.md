@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased
+## v0.1.4
+_发布日期：2027-01-01_
 
 - build: 依赖升级到 `go-sql-based-storage` v0.1.6（Health 的 nil 接收者守卫：零值方言上调用探活不再 SIGSEGV）。
 - ci: workflow 改用 `go-version-file` 读取 go.mod 的 Go 版本，不再写死 1.23/1.25
